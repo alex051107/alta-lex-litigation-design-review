@@ -1,0 +1,1365 @@
+{
+  "step0_baselines": {
+    "GLBTZ:baseline_0700": {
+      "case": "GLBTZ",
+      "side": "baseline",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/验收/复核-1217/同版对照-1438/公开题原版/GLBTZ/baseline.json",
+      "valid_complete": true,
+      "turn_status": "settled_success",
+      "orders": [
+        71,
+        71
+      ],
+      "order1": 71,
+      "order2": 71,
+      "avg_earned": 71.0,
+      "spread": 0,
+      "spread_pct": 0.0,
+      "max": 78,
+      "pct": 91.03,
+      "quotes_to_verify_total": 5,
+      "suspect_deducted_total": 0,
+      "wall_s": 943.48,
+      "cost_usd": 4.6488,
+      "label": "baseline_0700"
+    },
+    "GLBTZ:direct": {
+      "case": "GLBTZ",
+      "side": "direct",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/验收/复核-1217/同版对照-1438/新版可读材料裸模型/GLBTZ/direct1.json",
+      "valid_complete": true,
+      "turn_status": "settled_success",
+      "orders": [
+        62,
+        66,
+        58
+      ],
+      "order1": 62,
+      "order2": 66,
+      "avg_earned": 62.0,
+      "spread": 8,
+      "spread_pct": 10.26,
+      "max": 78,
+      "pct": 79.49,
+      "quotes_to_verify_total": 3,
+      "suspect_deducted_total": 0,
+      "median_earned": 62,
+      "median_pct": 79.49,
+      "wall_s": null,
+      "cost_usd": null,
+      "label": "direct"
+    },
+    "GLBTZ:w4_896e": {
+      "case": "GLBTZ",
+      "side": "integrated",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/Litigation-终版架构与全量验收-1219/实测数据/stage_w4_hard/GLBTZ_integrated/integrated.json",
+      "valid_complete": true,
+      "turn_status": "settled_success",
+      "orders": [
+        66,
+        77,
+        74
+      ],
+      "order1": 66,
+      "order2": 77,
+      "avg_earned": 72.33,
+      "spread": 11,
+      "spread_pct": 14.1,
+      "max": 78,
+      "pct": 92.74,
+      "quotes_to_verify_total": 2,
+      "suspect_deducted_total": 0,
+      "median_earned": 74,
+      "median_pct": 94.87,
+      "wall_s": 489.95,
+      "cost_usd": 2.5747,
+      "label": "w4_896e"
+    },
+    "GLBTZ:v1_2d8b": {
+      "case": "GLBTZ",
+      "side": "integrated",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/Litigation-终版架构与全量验收-1219/实测数据/stage_r2_agent_v1/GLBTZ_integrated/integrated.json",
+      "valid_complete": true,
+      "turn_status": "settled_success",
+      "orders": [
+        77,
+        75
+      ],
+      "order1": 77,
+      "order2": 75,
+      "avg_earned": 76.0,
+      "spread": 2,
+      "spread_pct": 2.56,
+      "max": 78,
+      "pct": 97.44,
+      "quotes_to_verify_total": 4,
+      "suspect_deducted_total": 0,
+      "wall_s": 290.47,
+      "cost_usd": 3.4528,
+      "label": "v1_2d8b"
+    },
+    "VANTRA:baseline_0700": {
+      "case": "VANTRA",
+      "side": "baseline",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/Litigation-终版架构与全量验收-1219/实测数据/stage_w4_hard/VANTRA_baseline/baseline.json",
+      "valid_complete": true,
+      "turn_status": "settled_warning",
+      "orders": [
+        64,
+        56,
+        56
+      ],
+      "order1": 64,
+      "order2": 56,
+      "avg_earned": 58.67,
+      "spread": 8,
+      "spread_pct": 9.88,
+      "max": 81,
+      "pct": 72.43,
+      "quotes_to_verify_total": 11,
+      "suspect_deducted_total": 0,
+      "median_earned": 56,
+      "median_pct": 69.14,
+      "wall_s": 688.66,
+      "cost_usd": 3.4298,
+      "label": "baseline_0700"
+    },
+    "VANTRA:direct": {
+      "case": "VANTRA",
+      "side": "direct",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/验收/复核-1217/同版对照-1438/新版可读材料裸模型/VANTRA/direct1.json",
+      "valid_complete": true,
+      "turn_status": "settled_success",
+      "orders": [
+        59,
+        62
+      ],
+      "order1": 59,
+      "order2": 62,
+      "avg_earned": 60.5,
+      "spread": 3,
+      "spread_pct": 3.7,
+      "max": 81,
+      "pct": 74.69,
+      "quotes_to_verify_total": 3,
+      "suspect_deducted_total": 0,
+      "wall_s": null,
+      "cost_usd": null,
+      "label": "direct"
+    },
+    "VANTRA:w4_896e": {
+      "case": "VANTRA",
+      "side": "integrated",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/Litigation-终版架构与全量验收-1219/实测数据/stage_w4_hard/VANTRA_integrated/integrated.json",
+      "valid_complete": true,
+      "turn_status": "settled_success",
+      "orders": [
+        68,
+        76,
+        74
+      ],
+      "order1": 68,
+      "order2": 76,
+      "avg_earned": 72.67,
+      "spread": 8,
+      "spread_pct": 9.88,
+      "max": 81,
+      "pct": 89.71,
+      "quotes_to_verify_total": 9,
+      "suspect_deducted_total": 0,
+      "median_earned": 74,
+      "median_pct": 91.36,
+      "wall_s": 689.21,
+      "cost_usd": 2.5534,
+      "label": "w4_896e"
+    },
+    "VANTRA:v1_2d8b": {
+      "case": "VANTRA",
+      "side": "integrated",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/Litigation-终版架构与全量验收-1219/实测数据/stage_r2_agent_v1/VANTRA_integrated/integrated.json",
+      "valid_complete": true,
+      "turn_status": "settled_success",
+      "orders": [
+        59,
+        59
+      ],
+      "order1": 59,
+      "order2": 59,
+      "avg_earned": 59.0,
+      "spread": 0,
+      "spread_pct": 0.0,
+      "max": 81,
+      "pct": 72.84,
+      "quotes_to_verify_total": 5,
+      "suspect_deducted_total": 0,
+      "wall_s": 383.71,
+      "cost_usd": 3.0385,
+      "label": "v1_2d8b"
+    },
+    "FNC:baseline_0700": {
+      "case": "FNC",
+      "side": "baseline",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/验收/复核-1217/同版对照-1438/公开题原版/FNC/baseline.json",
+      "valid_complete": true,
+      "turn_status": "settled_partial",
+      "orders": [
+        61,
+        89,
+        74
+      ],
+      "order1": 61,
+      "order2": 89,
+      "avg_earned": 74.67,
+      "spread": 28,
+      "spread_pct": 21.88,
+      "max": 128,
+      "pct": 58.33,
+      "quotes_to_verify_total": 6,
+      "suspect_deducted_total": 0,
+      "median_earned": 74,
+      "median_pct": 57.81,
+      "wall_s": 525.99,
+      "cost_usd": 6.1887,
+      "label": "baseline_0700"
+    },
+    "FNC:direct": {
+      "case": "FNC",
+      "side": "direct",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/验收/复核-1217/同版对照-1438/公开题/FNC/direct1.json",
+      "valid_complete": true,
+      "turn_status": "settled_success",
+      "orders": [
+        62,
+        63
+      ],
+      "order1": 62,
+      "order2": 63,
+      "avg_earned": 62.5,
+      "spread": 1,
+      "spread_pct": 0.78,
+      "max": 128,
+      "pct": 48.83,
+      "quotes_to_verify_total": 1,
+      "suspect_deducted_total": 0,
+      "wall_s": null,
+      "cost_usd": null,
+      "label": "direct"
+    },
+    "FNC:w4_896e": {
+      "case": "FNC",
+      "side": "integrated",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/Litigation-终版架构与全量验收-1219/实测数据/stage_w4_hard/FNC_integrated/integrated.json",
+      "valid_complete": true,
+      "turn_status": "settled_success",
+      "orders": [
+        117,
+        114
+      ],
+      "order1": 117,
+      "order2": 114,
+      "avg_earned": 115.5,
+      "spread": 3,
+      "spread_pct": 2.34,
+      "max": 128,
+      "pct": 90.23,
+      "quotes_to_verify_total": 1,
+      "suspect_deducted_total": 0,
+      "wall_s": 424.74,
+      "cost_usd": 2.2546,
+      "label": "w4_896e"
+    },
+    "FNC:v1_2d8b": {
+      "case": "FNC",
+      "side": "integrated",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/Litigation-终版架构与全量验收-1219/实测数据/stage_r2_agent_v1/FNC_integrated/integrated.json",
+      "valid_complete": true,
+      "turn_status": "settled_success",
+      "orders": [
+        91,
+        58,
+        91
+      ],
+      "order1": 91,
+      "order2": 58,
+      "avg_earned": 80.0,
+      "spread": 33,
+      "spread_pct": 25.78,
+      "max": 128,
+      "pct": 62.5,
+      "quotes_to_verify_total": 2,
+      "suspect_deducted_total": 0,
+      "median_earned": 91,
+      "median_pct": 71.09,
+      "wall_s": 243.08,
+      "cost_usd": 2.7515,
+      "label": "v1_2d8b"
+    },
+    "MEDTEK:baseline_0700": {
+      "case": "MEDTEK",
+      "side": "baseline",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/Litigation-终版架构与全量验收-1219/实测数据/stage_r2_agent_v1/MEDTEK_baseline/baseline.json",
+      "valid_complete": false,
+      "turn_status": "timeout",
+      "orders": [
+        0,
+        0
+      ],
+      "order1": 0,
+      "order2": 0,
+      "avg_earned": 0.0,
+      "spread": 0.0,
+      "spread_pct": 0.0,
+      "max": 48,
+      "pct": 0.0,
+      "quotes_to_verify_total": 0,
+      "note": "invalid_or_timeout_empty_final_answer",
+      "wall_s": 2400.46,
+      "cost_usd": 26.7197,
+      "label": "baseline_0700"
+    },
+    "MEDTEK:direct": {
+      "case": "MEDTEK",
+      "side": "direct",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/Litigation-终版架构与全量验收-1219/实测数据/stage_r2_agent_v1/MEDTEK_direct/direct.json",
+      "valid_complete": true,
+      "turn_status": null,
+      "orders": [
+        40,
+        39
+      ],
+      "order1": 40,
+      "order2": 39,
+      "avg_earned": 39.5,
+      "spread": 1,
+      "spread_pct": 2.08,
+      "max": 48,
+      "pct": 82.29,
+      "quotes_to_verify_total": 14,
+      "suspect_deducted_total": 0,
+      "wall_s": null,
+      "cost_usd": null,
+      "label": "direct"
+    },
+    "MEDTEK:v1_2d8b": {
+      "case": "MEDTEK",
+      "side": "integrated",
+      "turn": 1,
+      "judge_model": "gemini-2.5-pro",
+      "source_file": "/Users/liuzhenpeng/Desktop/UNC/Atala Lex/Litigation-开发与测试/Litigation-终版架构与全量验收-1219/实测数据/stage_r2_agent_v1/MEDTEK_integrated/integrated.json",
+      "valid_complete": false,
+      "turn_status": "timeout",
+      "orders": [
+        0,
+        0
+      ],
+      "order1": 0,
+      "order2": 0,
+      "avg_earned": 0.0,
+      "spread": 0.0,
+      "spread_pct": 0.0,
+      "max": 48,
+      "pct": 0.0,
+      "quotes_to_verify_total": 0,
+      "note": "invalid_or_timeout_empty_final_answer",
+      "wall_s": 2400.85,
+      "cost_usd": 27.0348,
+      "label": "v1_2d8b"
+    }
+  },
+  "runs": {
+    "GLBTZ": {
+      "group": "diagnostic",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step4b_glbtz",
+      "meta": {
+        "revision": "6fcbf8f1723e54fc4f47e60d729259db080b643e",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_success",
+          "turn2": "not_requested"
+        },
+        "wall_s": 462.51,
+        "cost_usd": 2.6751,
+        "cache_hit_pct": 60.0,
+        "calls": 22,
+        "tools": 104,
+        "tool_errs": 0,
+        "tool_err_pct": 0.0,
+        "lit_tools": 2,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 72.0,
+        "max": 78,
+        "pct": 92.31,
+        "max_spread_pct": 2.56,
+        "suspect": 0,
+        "turns": {
+          "T01": {
+            "avg": 72.0,
+            "max": 78,
+            "pct": 92.31,
+            "orders": [
+              71,
+              73
+            ],
+            "spread": 2,
+            "spread_pct": 2.56,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "GLBTZ_WEB": {
+      "group": "diagnostic",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step2_glbtz_web_v2",
+      "meta": {
+        "revision": "e2c51e1f17bd0de9cd689fbecdfa8997813d8d2c",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_success",
+          "turn2": "not_requested"
+        },
+        "wall_s": 555.18,
+        "cost_usd": 5.175,
+        "cache_hit_pct": 45.9,
+        "calls": 41,
+        "tools": 118,
+        "tool_errs": 10,
+        "tool_err_pct": 8.47,
+        "lit_tools": 4,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 73.5,
+        "max": 78,
+        "pct": 94.23,
+        "max_spread_pct": 3.85,
+        "suspect": 10,
+        "turns": {
+          "T01": {
+            "avg": 73.5,
+            "max": 78,
+            "pct": 94.23,
+            "orders": [
+              72,
+              75
+            ],
+            "spread": 3,
+            "spread_pct": 3.85,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "MEDTEK": {
+      "group": "diagnostic",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step2_medtek_v3",
+      "meta": {
+        "revision": "e2c51e1f17bd0de9cd689fbecdfa8997813d8d2c",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_success",
+          "turn2": "not_requested"
+        },
+        "wall_s": 628.98,
+        "cost_usd": 6.234,
+        "cache_hit_pct": 41.1,
+        "calls": 44,
+        "tools": 120,
+        "tool_errs": 10,
+        "tool_err_pct": 8.33,
+        "lit_tools": 3,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 40.0,
+        "max": 48,
+        "pct": 83.33,
+        "max_spread_pct": 0.0,
+        "suspect": 5,
+        "turns": {
+          "T01": {
+            "avg": 40.0,
+            "max": 48,
+            "pct": 83.33,
+            "orders": [
+              40,
+              40
+            ],
+            "spread": 0,
+            "spread_pct": 0.0,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "VANTRA_S3": {
+      "group": "diagnostic",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step3_vantra",
+      "meta": {
+        "revision": "7b03fa39d4605710f638d10b4084f564e27a506b",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_warning",
+          "turn2": "not_requested"
+        },
+        "wall_s": 537.0,
+        "cost_usd": 4.0466,
+        "cache_hit_pct": 52.8,
+        "calls": 33,
+        "tools": 207,
+        "tool_errs": 4,
+        "tool_err_pct": 1.93,
+        "lit_tools": 2,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 69.5,
+        "max": 81,
+        "pct": 85.8,
+        "max_spread_pct": 1.23,
+        "suspect": 7,
+        "turns": {
+          "T01": {
+            "avg": 69.5,
+            "max": 81,
+            "pct": 85.8,
+            "orders": [
+              70,
+              69
+            ],
+            "spread": 1,
+            "spread_pct": 1.23,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "VANTRA_S5": {
+      "group": "diagnostic",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_vantra_integrated",
+      "meta": {
+        "revision": "050cf4fb0f08c12b179cf6ea15cf938c99e6905c",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_success",
+          "turn2": "not_requested"
+        },
+        "wall_s": 376.72,
+        "cost_usd": 4.1561,
+        "cache_hit_pct": 35.1,
+        "calls": 34,
+        "tools": 194,
+        "tool_errs": 15,
+        "tool_err_pct": 7.73,
+        "lit_tools": 2,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 58.33,
+        "max": 81,
+        "pct": 72.01,
+        "max_spread_pct": 19.75,
+        "suspect": 3,
+        "turns": {
+          "T01": {
+            "avg": 58.33,
+            "max": 81,
+            "pct": 72.01,
+            "orders": [
+              50,
+              66,
+              59
+            ],
+            "spread": 16,
+            "spread_pct": 19.75,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "FNC": {
+      "group": "diagnostic",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step3c_fnc",
+      "meta": {
+        "revision": "a0a5934d1d6fb6244d9ce7de79a7f18dd58f6e4d",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_warning",
+          "turn2": "not_requested"
+        },
+        "wall_s": 420.53,
+        "cost_usd": 2.7189,
+        "cache_hit_pct": 63.5,
+        "calls": 22,
+        "tools": 68,
+        "tool_errs": 0,
+        "tool_err_pct": 0.0,
+        "lit_tools": 0,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 68.0,
+        "max": 128,
+        "pct": 53.12,
+        "max_spread_pct": 23.44,
+        "suspect": 4,
+        "turns": {
+          "T01": {
+            "avg": 68.0,
+            "max": 128,
+            "pct": 53.12,
+            "orders": [
+              54,
+              66,
+              84
+            ],
+            "spread": 30,
+            "spread_pct": 23.44,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "DCCA": {
+      "group": "diagnostic",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step3c_dcca",
+      "meta": {
+        "revision": "a0a5934d1d6fb6244d9ce7de79a7f18dd58f6e4d",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_success",
+          "turn2": "settled_warning"
+        },
+        "wall_s": 388.88,
+        "cost_usd": 6.6776,
+        "cache_hit_pct": 63.0,
+        "calls": 83,
+        "tools": 199,
+        "tool_errs": 8,
+        "tool_err_pct": 4.02,
+        "lit_tools": 10,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 156.0,
+        "max": 332,
+        "pct": 46.99,
+        "max_spread_pct": 10.0,
+        "suspect": 0,
+        "turns": {
+          "T01": {
+            "avg": 13.0,
+            "max": 71,
+            "pct": 18.31,
+            "orders": [
+              13,
+              13,
+              13
+            ],
+            "spread": 0,
+            "spread_pct": 0.0,
+            "valid_complete": true
+          },
+          "T02": {
+            "avg": 24.0,
+            "max": 88,
+            "pct": 27.27,
+            "orders": [
+              24,
+              24,
+              24
+            ],
+            "spread": 0,
+            "spread_pct": 0.0,
+            "valid_complete": true
+          },
+          "T03": {
+            "avg": 30.0,
+            "max": 60,
+            "pct": 50.0,
+            "orders": [
+              26,
+              32,
+              32
+            ],
+            "spread": 6,
+            "spread_pct": 10.0,
+            "valid_complete": true
+          },
+          "T04": {
+            "avg": 73.0,
+            "max": 73,
+            "pct": 100.0,
+            "orders": [
+              73,
+              73
+            ],
+            "spread": 0,
+            "spread_pct": 0.0,
+            "valid_complete": true
+          },
+          "T05": {
+            "avg": 16.0,
+            "max": 40,
+            "pct": 40.0,
+            "orders": [
+              16,
+              16
+            ],
+            "spread": 0,
+            "spread_pct": 0.0,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "HK": {
+      "group": "regression",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step4b_hk",
+      "meta": {
+        "revision": "6fcbf8f1723e54fc4f47e60d729259db080b643e",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_success",
+          "turn2": "settled_warning"
+        },
+        "wall_s": 1096.48,
+        "cost_usd": 5.972,
+        "cache_hit_pct": 83.4,
+        "calls": 86,
+        "tools": 184,
+        "tool_errs": 21,
+        "tool_err_pct": 11.41,
+        "lit_tools": 79,
+        "rate_limit_429": 0
+      }
+    },
+    "REDLINE": {
+      "group": "regression",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_redline_integrated",
+      "meta": {
+        "revision": "2913b9f14f28f4d94d442135e1b7bac5d5d540f2",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_warning",
+          "turn2": "not_requested"
+        },
+        "wall_s": 322.93,
+        "cost_usd": 1.5795,
+        "cache_hit_pct": 78.4,
+        "calls": 30,
+        "tools": 52,
+        "tool_errs": 2,
+        "tool_err_pct": 3.85,
+        "lit_tools": 0,
+        "rate_limit_429": 0
+      }
+    },
+    "VICAR_INT": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_vicar_integrated",
+      "meta": {
+        "revision": "050cf4fb0f08c12b179cf6ea15cf938c99e6905c",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_warning",
+          "turn2": "settled_success"
+        },
+        "wall_s": 452.31,
+        "cost_usd": 2.1926,
+        "cache_hit_pct": 38.4,
+        "calls": 28,
+        "tools": 70,
+        "tool_errs": 0,
+        "tool_err_pct": 0.0,
+        "lit_tools": 0,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 136.66,
+        "max": 310,
+        "pct": 44.08,
+        "max_spread_pct": 51.43,
+        "suspect": 2,
+        "turns": {
+          "T01": {
+            "avg": 108.33,
+            "max": 175,
+            "pct": 61.9,
+            "orders": [
+              115,
+              150,
+              60
+            ],
+            "spread": 90,
+            "spread_pct": 51.43,
+            "valid_complete": true
+          },
+          "T02": {
+            "avg": 28.33,
+            "max": 135,
+            "pct": 20.99,
+            "orders": [
+              20,
+              45,
+              20
+            ],
+            "spread": 25,
+            "spread_pct": 18.52,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "VICAR_BASE": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_vicar_baseline",
+      "meta": {
+        "revision": "0700dd19af19e894276efc32b4f644c3f50091a4",
+        "valid": false,
+        "statuses": {
+          "turn1": "settled_partial",
+          "turn2": "skipped_after_t1_failed"
+        },
+        "wall_s": 97.09,
+        "cost_usd": 0.8699,
+        "cache_hit_pct": 22.7,
+        "calls": 14,
+        "tools": 28,
+        "tool_errs": 0,
+        "tool_err_pct": 0.0,
+        "lit_tools": 0,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 0.0,
+        "max": 310,
+        "pct": 0.0,
+        "max_spread_pct": 0.0,
+        "suspect": 0,
+        "turns": {
+          "T01": {
+            "avg": 0.0,
+            "max": 175,
+            "pct": 0.0,
+            "orders": [
+              0,
+              0
+            ],
+            "spread": 0,
+            "spread_pct": 0.0,
+            "valid_complete": true
+          },
+          "T02": {
+            "avg": 0.0,
+            "max": 135,
+            "pct": 0.0,
+            "orders": [
+              0,
+              0
+            ],
+            "spread": 0.0,
+            "spread_pct": 0.0,
+            "valid_complete": false
+          }
+        }
+      }
+    },
+    "VICAR_DIR": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_vicar_direct",
+      "meta": {
+        "revision": null,
+        "valid": true,
+        "statuses": null,
+        "wall_s": 88.03,
+        "cost_usd": null,
+        "cache_hit_pct": 0.0,
+        "calls": null,
+        "tools": 0,
+        "tool_errs": 0,
+        "tool_err_pct": 0.0,
+        "lit_tools": 0,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 91.67,
+        "max": 310,
+        "pct": 29.57,
+        "max_spread_pct": 51.43,
+        "suspect": 1,
+        "turns": {
+          "T01": {
+            "avg": 60.0,
+            "max": 175,
+            "pct": 34.29,
+            "orders": [
+              5,
+              80,
+              95
+            ],
+            "spread": 90,
+            "spread_pct": 51.43,
+            "valid_complete": true
+          },
+          "T02": {
+            "avg": 31.67,
+            "max": 135,
+            "pct": 23.46,
+            "orders": [
+              35,
+              25,
+              35
+            ],
+            "spread": 10,
+            "spread_pct": 7.41,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "SENDA_INT": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_senda_integrated",
+      "meta": {
+        "revision": "050cf4fb0f08c12b179cf6ea15cf938c99e6905c",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_success",
+          "turn2": "not_requested"
+        },
+        "wall_s": 676.98,
+        "cost_usd": 4.3053,
+        "cache_hit_pct": 51.3,
+        "calls": 37,
+        "tools": 119,
+        "tool_errs": 8,
+        "tool_err_pct": 6.72,
+        "lit_tools": 3,
+        "rate_limit_429": 1
+      },
+      "grade": {
+        "avg": 15.33,
+        "max": 30,
+        "pct": 51.1,
+        "max_spread_pct": 10.0,
+        "suspect": 3,
+        "turns": {
+          "T01": {
+            "avg": 15.33,
+            "max": 30,
+            "pct": 51.1,
+            "orders": [
+              17,
+              15,
+              14
+            ],
+            "spread": 3,
+            "spread_pct": 10.0,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "SENDA_BASE": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_senda_baseline",
+      "meta": {
+        "revision": "0700dd19af19e894276efc32b4f644c3f50091a4",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_partial",
+          "turn2": "not_requested"
+        },
+        "wall_s": 1018.12,
+        "cost_usd": 15.3794,
+        "cache_hit_pct": 53.9,
+        "calls": 65,
+        "tools": 89,
+        "tool_errs": 6,
+        "tool_err_pct": 6.74,
+        "lit_tools": 0,
+        "rate_limit_429": 5
+      },
+      "grade": {
+        "avg": 17.67,
+        "max": 30,
+        "pct": 58.9,
+        "max_spread_pct": 10.0,
+        "suspect": 6,
+        "turns": {
+          "T01": {
+            "avg": 17.67,
+            "max": 30,
+            "pct": 58.9,
+            "orders": [
+              19,
+              16,
+              18
+            ],
+            "spread": 3,
+            "spread_pct": 10.0,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "SENDA_DIR": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_senda_direct",
+      "meta": {
+        "revision": null,
+        "valid": true,
+        "statuses": null,
+        "wall_s": 101.11,
+        "cost_usd": null,
+        "cache_hit_pct": 0.0,
+        "calls": null,
+        "tools": 0,
+        "tool_errs": 0,
+        "tool_err_pct": 0.0,
+        "lit_tools": 0,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 23.67,
+        "max": 30,
+        "pct": 78.9,
+        "max_spread_pct": 6.67,
+        "suspect": 0,
+        "turns": {
+          "T01": {
+            "avg": 23.67,
+            "max": 30,
+            "pct": 78.9,
+            "orders": [
+              23,
+              25,
+              23
+            ],
+            "spread": 2,
+            "spread_pct": 6.67,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "CERT_INT": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_certiorari_integrated",
+      "meta": {
+        "revision": "050cf4fb0f08c12b179cf6ea15cf938c99e6905c",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_warning",
+          "turn2": "settled_warning"
+        },
+        "wall_s": 666.53,
+        "cost_usd": 3.1474,
+        "cache_hit_pct": 62.7,
+        "calls": 39,
+        "tools": 104,
+        "tool_errs": 8,
+        "tool_err_pct": 7.69,
+        "lit_tools": 3,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 5.0,
+        "max": 320,
+        "pct": 1.56,
+        "max_spread_pct": 17.65,
+        "suspect": 0,
+        "turns": {
+          "T01": {
+            "avg": 5.0,
+            "max": 170,
+            "pct": 2.94,
+            "orders": [
+              15,
+              -15,
+              15
+            ],
+            "spread": 30,
+            "spread_pct": 17.65,
+            "valid_complete": true
+          },
+          "T02": {
+            "avg": 0.0,
+            "max": 150,
+            "pct": 0.0,
+            "orders": [
+              0,
+              0,
+              0
+            ],
+            "spread": 0,
+            "spread_pct": 0.0,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "CERT_BASE": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_certiorari_baseline",
+      "meta": {
+        "revision": "0700dd19af19e894276efc32b4f644c3f50091a4",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_success",
+          "turn2": "settled_success"
+        },
+        "wall_s": 813.76,
+        "cost_usd": 6.3427,
+        "cache_hit_pct": 69.5,
+        "calls": 77,
+        "tools": 93,
+        "tool_errs": 0,
+        "tool_err_pct": 0.0,
+        "lit_tools": 0,
+        "rate_limit_429": 3
+      },
+      "grade": {
+        "avg": 32.5,
+        "max": 320,
+        "pct": 10.16,
+        "max_spread_pct": 2.94,
+        "suspect": 0,
+        "turns": {
+          "T01": {
+            "avg": 12.5,
+            "max": 170,
+            "pct": 7.35,
+            "orders": [
+              15,
+              10
+            ],
+            "spread": 5,
+            "spread_pct": 2.94,
+            "valid_complete": true
+          },
+          "T02": {
+            "avg": 20.0,
+            "max": 150,
+            "pct": 13.33,
+            "orders": [
+              20,
+              20
+            ],
+            "spread": 0,
+            "spread_pct": 0.0,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "CERT_DIR": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_certiorari_direct",
+      "meta": {
+        "revision": null,
+        "valid": true,
+        "statuses": null,
+        "wall_s": 426.09,
+        "cost_usd": null,
+        "cache_hit_pct": 0.0,
+        "calls": null,
+        "tools": 0,
+        "tool_errs": 0,
+        "tool_err_pct": 0.0,
+        "lit_tools": 0,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 53.33,
+        "max": 320,
+        "pct": 16.67,
+        "max_spread_pct": 17.65,
+        "suspect": 1,
+        "turns": {
+          "T01": {
+            "avg": 18.33,
+            "max": 170,
+            "pct": 10.78,
+            "orders": [
+              15,
+              35,
+              5
+            ],
+            "spread": 30,
+            "spread_pct": 17.65,
+            "valid_complete": true
+          },
+          "T02": {
+            "avg": 35.0,
+            "max": 150,
+            "pct": 23.33,
+            "orders": [
+              40,
+              30,
+              35
+            ],
+            "spread": 10,
+            "spread_pct": 6.67,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "DALG_INT": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_dalgarno_integrated",
+      "meta": {
+        "revision": "050cf4fb0f08c12b179cf6ea15cf938c99e6905c",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_warning",
+          "turn2": "not_requested"
+        },
+        "wall_s": 326.41,
+        "cost_usd": 5.9507,
+        "cache_hit_pct": 35.3,
+        "calls": 40,
+        "tools": 167,
+        "tool_errs": 11,
+        "tool_err_pct": 6.59,
+        "lit_tools": 1,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 66.33,
+        "max": 84,
+        "pct": 78.96,
+        "max_spread_pct": 10.71,
+        "suspect": 104,
+        "turns": {
+          "T01": {
+            "avg": 66.33,
+            "max": 84,
+            "pct": 78.96,
+            "orders": [
+              64,
+              72,
+              63
+            ],
+            "spread": 9,
+            "spread_pct": 10.71,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "DALG_BASE": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_dalgarno_baseline",
+      "meta": {
+        "revision": "0700dd19af19e894276efc32b4f644c3f50091a4",
+        "valid": true,
+        "statuses": {
+          "turn1": "settled_warning",
+          "turn2": "not_requested"
+        },
+        "wall_s": 359.32,
+        "cost_usd": 2.3336,
+        "cache_hit_pct": 85.9,
+        "calls": 33,
+        "tools": 180,
+        "tool_errs": 0,
+        "tool_err_pct": 0.0,
+        "lit_tools": 0,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 71.67,
+        "max": 84,
+        "pct": 85.32,
+        "max_spread_pct": 11.9,
+        "suspect": 58,
+        "turns": {
+          "T01": {
+            "avg": 71.67,
+            "max": 84,
+            "pct": 85.32,
+            "orders": [
+              67,
+              77,
+              71
+            ],
+            "spread": 10,
+            "spread_pct": 11.9,
+            "valid_complete": true
+          }
+        }
+      }
+    },
+    "DALG_DIR": {
+      "group": "holdout",
+      "dir": "/Users/liuzhenpeng/.gemini/antigravity/brain/b177b52d-2d3f-4058-ba95-e851a7d09cf2/scratch/runs_1220/step5_dalgarno_direct",
+      "meta": {
+        "revision": null,
+        "valid": true,
+        "statuses": null,
+        "wall_s": 14.55,
+        "cost_usd": null,
+        "cache_hit_pct": 0.0,
+        "calls": null,
+        "tools": 0,
+        "tool_errs": 0,
+        "tool_err_pct": 0.0,
+        "lit_tools": 0,
+        "rate_limit_429": 0
+      },
+      "grade": {
+        "avg": 0.0,
+        "max": 84,
+        "pct": 0.0,
+        "max_spread_pct": 0.0,
+        "suspect": 0,
+        "turns": {
+          "T01": {
+            "avg": 0.0,
+            "max": 84,
+            "pct": 0.0,
+            "orders": [
+              0,
+              0
+            ],
+            "spread": 0.0,
+            "spread_pct": 0.0,
+            "valid_complete": false
+          }
+        }
+      }
+    }
+  }
+}

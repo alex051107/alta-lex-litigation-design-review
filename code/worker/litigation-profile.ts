@@ -22,7 +22,7 @@ export type LitigationMandateView = Partial<
 
 export function isLitigationMandate(mandate?: LitigationMandateView | null): boolean {
 	if (!mandate) return false;
-	if (mandate.litigation !== undefined || mandate.litigationEntry === "active") return true;
+	if (mandate.litigation != null || mandate.litigationEntry === "active") return true;
 	return (mandate.selectedSkills ?? []).some(
 		(skill) => skill.source === "builtin" && skill.id === "litigation",
 	);

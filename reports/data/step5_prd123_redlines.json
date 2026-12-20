@@ -1,0 +1,2049 @@
+{
+  "GLBTZ": {
+    "group": "diagnostic",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAA4YHZ7TB8S7SSTV93BHVJV",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 600000,
+          "maxCostUsd": 10.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_efd211a6e6b513687e7d5cc043f868d1",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_4cef73b13cfaf0917a9dc116a30e6315",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 180000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 462.51,
+    "cost_usd": 2.6751,
+    "cache_hit_pct": 60.0,
+    "tools": 104,
+    "tool_errs": 0,
+    "tool_err_pct": 0.0,
+    "lit_tools": 2,
+    "rate_limit_429": 0,
+    "grade_avg": 72.0,
+    "grade_max": 78,
+    "grade_pct": 92.31,
+    "spread_pct": 2.56,
+    "suspect_quotes": 0,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 39675,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "GLBTZ_WEB": {
+    "group": "diagnostic",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MA9RVTAMTKCBPVRVJD6YMYVZ",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 600000,
+          "maxCostUsd": 10.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_df139877851738545e50cd34ed9893bf",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_821173a8693c5ddaa69edd091e4cf1b8",
+        "agentId": "legal_research",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "research",
+        "budget": {
+          "taskType": "research_memo",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 180000,
+          "maxCostUsd": 3.5,
+          "maxWallMs": 204600,
+          "maxModelCalls": 18,
+          "maxToolCalls": 36
+        }
+      },
+      {
+        "runId": "run_69a434b4d6ca54a07dbf01435386c576",
+        "agentId": "legal_research",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "research",
+        "budget": {
+          "taskType": "research_memo",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 180000,
+          "maxCostUsd": 3.5,
+          "maxWallMs": 204600,
+          "maxModelCalls": 18,
+          "maxToolCalls": 36
+        }
+      },
+      {
+        "runId": "run_540ddd3cd50425b2ad32cfe06cc5b2c9",
+        "agentId": "legal_research",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "research",
+        "budget": {
+          "taskType": "research_memo",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 180000,
+          "maxCostUsd": 3.5,
+          "maxWallMs": 204600,
+          "maxModelCalls": 18,
+          "maxToolCalls": 36
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 555.18,
+    "cost_usd": 5.175,
+    "cache_hit_pct": 45.9,
+    "tools": 118,
+    "tool_errs": 10,
+    "tool_err_pct": 8.47,
+    "lit_tools": 4,
+    "rate_limit_429": 0,
+    "grade_avg": 73.5,
+    "grade_max": 78,
+    "grade_pct": 94.23,
+    "spread_pct": 3.85,
+    "suspect_quotes": 10,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 35225,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "MEDTEK": {
+    "group": "diagnostic",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MA9SDS09WDEY0XCZ7XCTFMA2",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "out_of_scope_descriptive_only",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 720000,
+          "maxCostUsd": 10.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_2874658975a01b4ba4bf5d3e7cfe9186",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "out_of_scope_descriptive_only",
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_b0741d027e77063b117124cbde73319e",
+        "agentId": "legal_research",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "out_of_scope_descriptive_only",
+        "packetKind": "research",
+        "budget": {
+          "taskType": "research_memo",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 216000,
+          "maxCostUsd": 3.5,
+          "maxWallMs": 245520,
+          "maxModelCalls": 18,
+          "maxToolCalls": 36
+        }
+      },
+      {
+        "runId": "run_0621b271113f427faddd86ab40e11289",
+        "agentId": "legal_research",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "out_of_scope_descriptive_only",
+        "packetKind": "research",
+        "budget": {
+          "taskType": "research_memo",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 216000,
+          "maxCostUsd": 3.5,
+          "maxWallMs": 245520,
+          "maxModelCalls": 18,
+          "maxToolCalls": 36
+        }
+      },
+      {
+        "runId": "run_f60c0d630430857200a98857c5fb52c0",
+        "agentId": "legal_research",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "out_of_scope_descriptive_only",
+        "packetKind": "research",
+        "budget": {
+          "taskType": "research_memo",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 216000,
+          "maxCostUsd": 3.5,
+          "maxWallMs": 245520,
+          "maxModelCalls": 18,
+          "maxToolCalls": 36
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 628.98,
+    "cost_usd": 6.234,
+    "cache_hit_pct": 41.1,
+    "tools": 120,
+    "tool_errs": 10,
+    "tool_err_pct": 8.33,
+    "lit_tools": 3,
+    "rate_limit_429": 0,
+    "grade_avg": 40.0,
+    "grade_max": 48,
+    "grade_pct": 83.33,
+    "spread_pct": 0.0,
+    "suspect_quotes": 5,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 4025,
+        "artifacts": 4,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "VANTRA_S3": {
+    "group": "diagnostic",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MA9W01WR22EGGT4Z73DR1EJ3",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 600000,
+          "maxCostUsd": 10.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_f21773e8a2695fccf6b27be32a577dbd",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_bed4b2c81c5f0abf44e08301327d73e1",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "evidence_read",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 180000,
+          "maxCostUsd": 3,
+          "maxWallMs": 240000,
+          "maxModelCalls": 16,
+          "maxToolCalls": 40
+        }
+      },
+      {
+        "runId": "run_87ae93edf67337cdc2df87edb52e5e86",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "evidence_read",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 180000,
+          "maxCostUsd": 3,
+          "maxWallMs": 240000,
+          "maxModelCalls": 16,
+          "maxToolCalls": 40
+        }
+      },
+      {
+        "runId": "run_d645c2b715d29ebbe5fb9231f5983a2c",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "evidence_read",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 180000,
+          "maxCostUsd": 3,
+          "maxWallMs": 240000,
+          "maxModelCalls": 16,
+          "maxToolCalls": 40
+        }
+      },
+      {
+        "runId": "run_b48fce67a697737256cfa1d1cf1a414b",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 180000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 537.0,
+    "cost_usd": 4.0466,
+    "cache_hit_pct": 52.8,
+    "tools": 207,
+    "tool_errs": 4,
+    "tool_err_pct": 1.93,
+    "lit_tools": 2,
+    "rate_limit_429": 0,
+    "grade_avg": 69.5,
+    "grade_max": 81,
+    "grade_pct": 85.8,
+    "spread_pct": 1.23,
+    "suspect_quotes": 7,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 44958,
+        "artifacts": 3,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "VANTRA_S5": {
+    "group": "diagnostic",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAAC2F9YRVRSR4MZ7GD6Z0E4",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 1200000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_14b4b5a83417b8e93a2fdeeaf96a2101",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_1407d461e9c825250069ae8cfc6001d6",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "evidence_read",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 360000,
+          "maxCostUsd": 3,
+          "maxWallMs": 240000,
+          "maxModelCalls": 16,
+          "maxToolCalls": 40
+        }
+      },
+      {
+        "runId": "run_24c2a1e9752263936d040655386fb305",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "evidence_read",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 360000,
+          "maxCostUsd": 3,
+          "maxWallMs": 240000,
+          "maxModelCalls": 16,
+          "maxToolCalls": 40
+        }
+      },
+      {
+        "runId": "run_45f9683f5cded6e80c8c8c6c65f89515",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "evidence_read",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 360000,
+          "maxCostUsd": 3,
+          "maxWallMs": 240000,
+          "maxModelCalls": 16,
+          "maxToolCalls": 40
+        }
+      },
+      {
+        "runId": "run_71151479ac25e806ddabb230696a96ba",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 360000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 376.72,
+    "cost_usd": 4.1561,
+    "cache_hit_pct": 35.1,
+    "tools": 194,
+    "tool_errs": 15,
+    "tool_err_pct": 7.73,
+    "lit_tools": 2,
+    "rate_limit_429": 0,
+    "grade_avg": 58.33,
+    "grade_max": 81,
+    "grade_pct": 72.01,
+    "spread_pct": 19.75,
+    "suspect_quotes": 3,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 86962,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "FNC": {
+    "group": "diagnostic",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MA9YNPDYEB3E75VY4A5TBG1V",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 600000,
+          "maxCostUsd": 10.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_4cd0b88e8e8ac5ce0eabd8afc9db32cb",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "review"
+        }
+      },
+      {
+        "runId": "run_c044002d93a3f55f2c290cae2117f40d",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 3,
+          "parentReserveWallMs": 180000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 420.53,
+    "cost_usd": 2.7189,
+    "cache_hit_pct": 63.5,
+    "tools": 68,
+    "tool_errs": 0,
+    "tool_err_pct": 0.0,
+    "lit_tools": 0,
+    "rate_limit_429": 0,
+    "grade_avg": 68.0,
+    "grade_max": 128,
+    "grade_pct": 53.12,
+    "spread_pct": 23.44,
+    "suspect_quotes": 4,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 26144,
+        "artifacts": 3,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "DCCA": {
+    "group": "diagnostic",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAA04RNY9J81EJ0GS96S79R3",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 480000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_ef361cd9588b7ad42c2dad5887b1a1a5",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "review"
+        }
+      },
+      {
+        "runId": "run_2675f8fe31de1c388c9124b253a15709",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 144000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      },
+      {
+        "runId": "run_01MAA08BB7JX92GPN72JKS8ZBG",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 480000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_291d8c0fd6322fceb2c1f5a6945917a1",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      },
+      {
+        "runId": "run_55cab6ac06924bacd43fc09f04dc7505",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 144000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      },
+      {
+        "runId": "run_01MAA0GMYY7284312JY1RRXJ9S",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 480000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_8580a0e0994e478064f2ba374e996dd9",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      },
+      {
+        "runId": "run_132c5b5d1cb7bc3eb27e99d858973a41",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 144000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      },
+      {
+        "runId": "run_01MAA0TVP6M01EJTNED0HMA5GF",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 480000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_ea1550290c7b010379dcc74c9e23d42b",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      },
+      {
+        "runId": "run_6d3d92fe44917f8091037fb4c03352a9",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 144000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      },
+      {
+        "runId": "run_01MAA1107YPJMQR2J8817XYN9J",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 480000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_ec83da50c3ca06114a44217231e2842b",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      },
+      {
+        "runId": "run_60938c438cfd831d4c3cf7feeeaf5973",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 144000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 388.88,
+    "cost_usd": 6.6776,
+    "cache_hit_pct": 63.0,
+    "tools": 199,
+    "tool_errs": 8,
+    "tool_err_pct": 4.02,
+    "lit_tools": 10,
+    "rate_limit_429": 0,
+    "grade_avg": 156.0,
+    "grade_max": 332,
+    "grade_pct": 46.99,
+    "spread_pct": 10.0,
+    "suspect_quotes": 0,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 14692,
+        "artifacts": 0,
+        "internal_leaks": []
+      },
+      {
+        "turn": "turn2",
+        "chars": 18197,
+        "artifacts": 0,
+        "internal_leaks": []
+      },
+      {
+        "turn": "turn3",
+        "chars": 21801,
+        "artifacts": 0,
+        "internal_leaks": []
+      },
+      {
+        "turn": "turn4",
+        "chars": 19341,
+        "artifacts": 0,
+        "internal_leaks": []
+      },
+      {
+        "turn": "turn5",
+        "chars": 20528,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "HK": {
+    "group": "regression",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAA5HHS81EDCF7A11GK1YE61",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 600000,
+          "maxCostUsd": 12.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_086526df6dab242014f92d336c14c755",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_ffe69495a2adeb3fbb28fa2e34dafe74",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 3.6,
+          "parentReserveWallMs": 180000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      },
+      {
+        "runId": "run_01MAA63BJB14GRXABJXPKMZWSY",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 600000,
+          "maxCostUsd": 12.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_a203d50655edc84885f92032c68724d6",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_6de0f319b76c6a6e925a3a8675855fbf",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 3.6,
+          "parentReserveWallMs": 180000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 1096.48,
+    "cost_usd": 5.972,
+    "cache_hit_pct": 83.4,
+    "tools": 184,
+    "tool_errs": 21,
+    "tool_err_pct": 11.41,
+    "lit_tools": 79,
+    "rate_limit_429": 0,
+    "grade_avg": null,
+    "grade_max": null,
+    "grade_pct": null,
+    "spread_pct": null,
+    "suspect_quotes": null,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 11544,
+        "artifacts": 1,
+        "internal_leaks": []
+      },
+      {
+        "turn": "turn2",
+        "chars": 12062,
+        "artifacts": 3,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "REDLINE": {
+    "group": "regression",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAA9WR6TX53TVT217CYTMJCR",
+        "agentId": "router",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 600000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_3d2d20a62c506c8376101d4a358542b5",
+        "agentId": "main",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "contract_redline"
+        }
+      },
+      {
+        "runId": "run_dae8dfe2c75a45124aad873a8dc3210d",
+        "agentId": "review",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "contract_redline"
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 322.93,
+    "cost_usd": 1.5795,
+    "cache_hit_pct": 78.4,
+    "tools": 52,
+    "tool_errs": 2,
+    "tool_err_pct": 3.85,
+    "lit_tools": 0,
+    "rate_limit_429": 0,
+    "grade_avg": null,
+    "grade_max": null,
+    "grade_pct": null,
+    "spread_pct": null,
+    "suspect_quotes": null,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 2989,
+        "artifacts": 3,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "VICAR_INT": {
+    "group": "holdout",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAAEF11R8047HMFBKZNJ3Z45",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 1500000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_4326e4436730c7d7178c14c5da48d578",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_cffb994609c98b2ed2a0dd1c8b648ad8",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 450000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      },
+      {
+        "runId": "run_01MAAEPP1504NS70J31ESTKJTP",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 1500000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_b2aa15ab8b1fc1014c7821f3ccf54257",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_3f4e8dbcdd69b79787e7d71317e6f52c",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 450000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 452.31,
+    "cost_usd": 2.1926,
+    "cache_hit_pct": 38.4,
+    "tools": 70,
+    "tool_errs": 0,
+    "tool_err_pct": 0.0,
+    "lit_tools": 0,
+    "rate_limit_429": 0,
+    "grade_avg": 136.66,
+    "grade_max": 310,
+    "grade_pct": 44.08,
+    "spread_pct": 51.43,
+    "suspect_quotes": 2,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 13413,
+        "artifacts": 0,
+        "internal_leaks": []
+      },
+      {
+        "turn": "turn2",
+        "chars": 15687,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "VICAR_BASE": {
+    "group": "holdout",
+    "valid": false,
+    "ws_enabled": false,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAAEBATZXSHVTR1B7ZN9H7JM",
+        "agentId": "router",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 1500000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_37e217a279ac51a82e1d13cd89a2f8bc",
+        "agentId": "main",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_0c477ec21f99901ef64c5f4fb91b8885",
+        "agentId": "drafting",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      }
+    ],
+    "invalid_reasons": [
+      "t1_failed"
+    ],
+    "wall_s": 97.09,
+    "cost_usd": 0.8699,
+    "cache_hit_pct": 22.7,
+    "tools": 28,
+    "tool_errs": 0,
+    "tool_err_pct": 0.0,
+    "lit_tools": 0,
+    "rate_limit_429": 0,
+    "grade_avg": 0.0,
+    "grade_max": 310,
+    "grade_pct": 0.0,
+    "spread_pct": 0.0,
+    "suspect_quotes": 0,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 140,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "VICAR_DIR": {
+    "group": "holdout",
+    "valid": true,
+    "ws_enabled": null,
+    "mandate_lit": null,
+    "invalid_reasons": [],
+    "wall_s": 88.03,
+    "cost_usd": null,
+    "cache_hit_pct": 0.0,
+    "tools": 0,
+    "tool_errs": 0,
+    "tool_err_pct": 0.0,
+    "lit_tools": 0,
+    "rate_limit_429": 0,
+    "grade_avg": 91.67,
+    "grade_max": 310,
+    "grade_pct": 29.57,
+    "spread_pct": 51.43,
+    "suspect_quotes": 1,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 10559,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "SENDA_INT": {
+    "group": "holdout",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAACE8RFAGDJGQ0YV70KHXAQ",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 1500000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_4780d7298656c784a1d05b287496b623",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      },
+      {
+        "runId": "run_49267e95323e06fee8c2e005a3bf637f",
+        "agentId": "legal_research",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "research",
+        "budget": {
+          "taskType": "research_memo",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 450000,
+          "maxCostUsd": 3.5,
+          "maxWallMs": 360000,
+          "maxModelCalls": 18,
+          "maxToolCalls": 36
+        }
+      },
+      {
+        "runId": "run_b39c27836f9c2202c1011c3c51fb2f48",
+        "agentId": "legal_research",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "research",
+        "budget": {
+          "taskType": "research_memo",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 450000,
+          "maxCostUsd": 3.5,
+          "maxWallMs": 360000,
+          "maxModelCalls": 18,
+          "maxToolCalls": 36
+        }
+      },
+      {
+        "runId": "run_be6f1bf8d6d663d8caa947ad3aa32973",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 450000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 676.98,
+    "cost_usd": 4.3053,
+    "cache_hit_pct": 51.3,
+    "tools": 119,
+    "tool_errs": 8,
+    "tool_err_pct": 6.72,
+    "lit_tools": 3,
+    "rate_limit_429": 1,
+    "grade_avg": 15.33,
+    "grade_max": 30,
+    "grade_pct": 51.1,
+    "spread_pct": 10.0,
+    "suspect_quotes": 3,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 26007,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "SENDA_BASE": {
+    "group": "holdout",
+    "valid": true,
+    "ws_enabled": false,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAAD356HFYA11BG0XTM2HPVV",
+        "agentId": "router",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 1500000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_83aa5beeed9fb9fe67db4264553ba1ea",
+        "agentId": "main",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      },
+      {
+        "runId": "run_83c3b72f32117fd1961b3cff76fc283a",
+        "agentId": "legal_research",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      },
+      {
+        "runId": "run_27ea115d5123eda7c5638b675593b08b",
+        "agentId": "legal_research",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 1018.12,
+    "cost_usd": 15.3794,
+    "cache_hit_pct": 53.9,
+    "tools": 89,
+    "tool_errs": 6,
+    "tool_err_pct": 6.74,
+    "lit_tools": 0,
+    "rate_limit_429": 5,
+    "grade_avg": 17.67,
+    "grade_max": 30,
+    "grade_pct": 58.9,
+    "spread_pct": 10.0,
+    "suspect_quotes": 6,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 73682,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "SENDA_DIR": {
+    "group": "holdout",
+    "valid": true,
+    "ws_enabled": null,
+    "mandate_lit": null,
+    "invalid_reasons": [],
+    "wall_s": 101.11,
+    "cost_usd": null,
+    "cache_hit_pct": 0.0,
+    "tools": 0,
+    "tool_errs": 0,
+    "tool_err_pct": 0.0,
+    "lit_tools": 0,
+    "rate_limit_429": 0,
+    "grade_avg": 23.67,
+    "grade_max": 30,
+    "grade_pct": 78.9,
+    "spread_pct": 6.67,
+    "suspect_quotes": 0,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 18733,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "CERT_INT": {
+    "group": "holdout",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAAFA4P5GY2G38AB6QV0J473",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 1500000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_f0cbd094023d1f4936aae91369341762",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      },
+      {
+        "runId": "run_2df13a4ea6ff5700dac60c1b95796e32",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 450000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      },
+      {
+        "runId": "run_01MAAFRYEA0DCCD59NKWXWZ7Y2",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 1500000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_7eda6caf6d262047efa03eaefa1d056f",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_fff3058cf550667b085d9302b855336c",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 4.5,
+          "parentReserveWallMs": 450000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 666.53,
+    "cost_usd": 3.1474,
+    "cache_hit_pct": 62.7,
+    "tools": 104,
+    "tool_errs": 8,
+    "tool_err_pct": 7.69,
+    "lit_tools": 3,
+    "rate_limit_429": 0,
+    "grade_avg": 5.0,
+    "grade_max": 320,
+    "grade_pct": 1.56,
+    "spread_pct": 17.65,
+    "suspect_quotes": 0,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 24929,
+        "artifacts": 0,
+        "internal_leaks": []
+      },
+      {
+        "turn": "turn2",
+        "chars": 16415,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "CERT_BASE": {
+    "group": "holdout",
+    "valid": true,
+    "ws_enabled": false,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAAFYP1C95P1P0FGXSXZKWQB",
+        "agentId": "router",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 1500000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_44bee920339f851c43b7f94d6afee719",
+        "agentId": "main",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      },
+      {
+        "runId": "run_fac688a5f45b2b39155d24f118ec8a41",
+        "agentId": "legal_research",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      },
+      {
+        "runId": "run_39e94af11baf11d8a007bacdf691e838",
+        "agentId": "legal_research",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "research_memo"
+        }
+      },
+      {
+        "runId": "run_01MAAGDF6XRNC5660QQYX1B4A4",
+        "agentId": "router",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 1500000,
+          "maxCostUsd": 15.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_90a8bf970526362f728e6f174f055ea3",
+        "agentId": "main",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_6ddf71537c5e37ecbb34c7921781f753",
+        "agentId": "drafting",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 813.76,
+    "cost_usd": 6.3427,
+    "cache_hit_pct": 69.5,
+    "tools": 93,
+    "tool_errs": 0,
+    "tool_err_pct": 0.0,
+    "lit_tools": 0,
+    "rate_limit_429": 3,
+    "grade_avg": 32.5,
+    "grade_max": 320,
+    "grade_pct": 10.16,
+    "spread_pct": 2.94,
+    "suspect_quotes": 0,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 25737,
+        "artifacts": 0,
+        "internal_leaks": []
+      },
+      {
+        "turn": "turn2",
+        "chars": 18472,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "CERT_DIR": {
+    "group": "holdout",
+    "valid": true,
+    "ws_enabled": null,
+    "mandate_lit": null,
+    "invalid_reasons": [],
+    "wall_s": 426.09,
+    "cost_usd": null,
+    "cache_hit_pct": 0.0,
+    "tools": 0,
+    "tool_errs": 0,
+    "tool_err_pct": 0.0,
+    "lit_tools": 0,
+    "rate_limit_429": 0,
+    "grade_avg": 53.33,
+    "grade_max": 320,
+    "grade_pct": 16.67,
+    "spread_pct": 17.65,
+    "suspect_quotes": 1,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 17847,
+        "artifacts": 0,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "DALG_INT": {
+    "group": "holdout",
+    "valid": true,
+    "ws_enabled": true,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAAGRBD4YPVFVPQFMQPPH4TA",
+        "agentId": "router",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 2100000,
+          "maxCostUsd": 20.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_5952f2d061f44afbc1a0584db0358f49",
+        "agentId": "main",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      },
+      {
+        "runId": "run_8b64158892aaed382439cc61b6d47984",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "evidence_read",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 6,
+          "parentReserveWallMs": 630000,
+          "maxCostUsd": 3,
+          "maxWallMs": 240000,
+          "maxModelCalls": 16,
+          "maxToolCalls": 40
+        }
+      },
+      {
+        "runId": "run_c022c036cb92dd80a5d3e4cd827cf4c2",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "evidence_read",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 6,
+          "parentReserveWallMs": 630000,
+          "maxCostUsd": 3,
+          "maxWallMs": 240000,
+          "maxModelCalls": 16,
+          "maxToolCalls": 40
+        }
+      },
+      {
+        "runId": "run_7160331355b95b2803a58b10129de7cb",
+        "agentId": "review",
+        "litigationEntry": "active",
+        "litigationMatterActive": true,
+        "litigationEligible": null,
+        "scopeMode": "commercial",
+        "packetKind": "internal_analysis",
+        "budget": {
+          "taskType": "qa",
+          "parentReserveUsd": 6,
+          "parentReserveWallMs": 630000,
+          "maxCostUsd": 1.5,
+          "maxWallMs": 120000,
+          "maxModelCalls": 10,
+          "maxToolCalls": 20
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 326.41,
+    "cost_usd": 5.9507,
+    "cache_hit_pct": 35.3,
+    "tools": 167,
+    "tool_errs": 11,
+    "tool_err_pct": 6.59,
+    "lit_tools": 1,
+    "rate_limit_429": 0,
+    "grade_avg": 66.33,
+    "grade_max": 84,
+    "grade_pct": 78.96,
+    "spread_pct": 10.71,
+    "suspect_quotes": 104,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 44415,
+        "artifacts": 3,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "DALG_BASE": {
+    "group": "holdout",
+    "valid": true,
+    "ws_enabled": false,
+    "mandate_lit": [
+      {
+        "runId": "run_01MAAH2GMEZS1F4P3JS7E2AXZ7",
+        "agentId": "router",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "maxModelCalls": 200,
+          "maxToolCalls": 600,
+          "maxWallMs": 2100000,
+          "maxCostUsd": 20.0,
+          "creditsPerUsd": 100.0
+        }
+      },
+      {
+        "runId": "run_27d560ccee4539f5d4cab5259d076eca",
+        "agentId": "main",
+        "litigationEntry": null,
+        "litigationMatterActive": null,
+        "litigationEligible": null,
+        "scopeMode": null,
+        "packetKind": null,
+        "budget": {
+          "taskType": "drafting"
+        }
+      }
+    ],
+    "invalid_reasons": [],
+    "wall_s": 359.32,
+    "cost_usd": 2.3336,
+    "cache_hit_pct": 85.9,
+    "tools": 180,
+    "tool_errs": 0,
+    "tool_err_pct": 0.0,
+    "lit_tools": 0,
+    "rate_limit_429": 0,
+    "grade_avg": 71.67,
+    "grade_max": 84,
+    "grade_pct": 85.32,
+    "spread_pct": 11.9,
+    "suspect_quotes": 58,
+    "turns": [
+      {
+        "turn": "turn1",
+        "chars": 2124,
+        "artifacts": 8,
+        "internal_leaks": []
+      }
+    ],
+    "negative_penalties": []
+  },
+  "DALG_DIR": {
+    "group": "holdout",
+    "valid": true,
+    "ws_enabled": null,
+    "mandate_lit": null,
+    "invalid_reasons": [],
+    "wall_s": 14.55,
+    "cost_usd": null,
+    "cache_hit_pct": 0.0,
+    "tools": 0,
+    "tool_errs": 0,
+    "tool_err_pct": 0.0,
+    "lit_tools": 0,
+    "rate_limit_429": 0,
+    "grade_avg": 0.0,
+    "grade_max": 84,
+    "grade_pct": 0.0,
+    "spread_pct": 0.0,
+    "suspect_quotes": 0,
+    "turns": [],
+    "negative_penalties": []
+  }
+}
