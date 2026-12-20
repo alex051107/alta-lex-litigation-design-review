@@ -187,12 +187,12 @@ flowchart LR
 
 | 公开基准与发布方 | 测试题与案情说明 | 考察重点与官方标准 | 当前进展 |
 |---|---|---|---|
-| **Global Legal Bench (GLB)**<br/>Legal Benchmarks 公开跨国法律实务基准 | **坦桑尼亚外国仲裁裁决执行案（`GLBTZ`）**：客户赢得 ICC 国际仲裁，但债务人资产分布在坦桑尼亚大陆与桑给巴尔两地，须结合 13 份法规、裁决书、合同和资产报告出具执行路线与时效意见 | 78 项官方逐条评分（官方过线 75/78），原题允许联网查坦桑尼亚现行法与临时救济程序，重点考陌生法域、最紧时效与双轨司法区资产触达 | 上一旧版闭卷得 53/78（低于公司标准版 59/78）；最新代码 `da7eb99f5` 正在重跑闭卷与开网两版 |
-| **Global Legal Bench (GLB)**<br/>Legal Benchmarks 公开跨国法律实务基准 | **新加坡分期付款争议案（`VANTRA`）**：围绕商业分期支付强行扣款争议，案卷包含 55 份邮件、合同、账表和标记保密的客户来信，须同时交付完整时间线与法务处置意见 | 81 项官方逐条评分（官方过线 77/81），重点考 55 份附件大规模跨文件核对、表格审阅能力与保密来信处理 | 此前仅在旧版线上试跑过且未拿到诉讼工具权限；最新代码正在本机全栈首次正面对比公司标准版 |
-| **LegalReasonBench**<br/>micro1 公开多阶段诉讼推理基准 | **美国不方便法院移送动议案（`FNC`）及多轮原案（如 `DCCA` 警员纪律复审）**：长卷宗逐页引证、拆解对方论点与统计口径漏洞，以及 3–4 轮连续推进的诉讼程序 | `FNC` 首轮 128 分官方评分表加 2 项各扣 30 分红线；`DCCA` 等考跨轮状态保持与长程程序推理 | 此前仅跑过内部改写版 `FNC2`（96.5 分，高于裸模型 92.5）；最新代码正在补跑官方原版与多轮原案 |
+| **[Global Legal Bench (GLB)](https://www.legalbenchmarks.ai/research/glb)**<br/>Legal Benchmarks 公开跨国法律实务基准（[HuggingFace 数据集](https://huggingface.co/datasets/legalbenchmarks/glb)） | **[坦桑尼亚外国仲裁裁决执行案（`GLBTZ`）](https://huggingface.co/datasets/legalbenchmarks/glb/tree/main/tasks/arbitration-award-enforcement-tanzania)**：客户赢得 ICC 国际仲裁，但债务人资产分布在坦桑尼亚大陆与桑给巴尔两地，须结合 13 份法规、裁决书、合同和资产报告出具执行路线与时效意见 | 78 项官方逐条评分（官方过线 75/78），原题允许联网查坦桑尼亚现行法与临时救济程序，重点考陌生法域、最紧时效与双轨司法区资产触达 | 上一旧版闭卷得 53/78（低于公司标准版 59/78）；最新代码 `da7eb99f5` 正在重跑闭卷与开网两版 |
+| **[Global Legal Bench (GLB)](https://www.legalbenchmarks.ai/research/glb)**<br/>Legal Benchmarks 公开跨国法律实务基准（[HuggingFace 数据集](https://huggingface.co/datasets/legalbenchmarks/glb)） | **[新加坡分期付款争议案（`VANTRA`）](https://huggingface.co/datasets/legalbenchmarks/glb/tree/main/tasks/vantra-tessel-bnpl-force-capture)**：围绕商业分期支付强行扣款争议，案卷包含 55 份邮件、合同、账表和标记保密的客户来信，须同时交付完整时间线与法务处置意见 | 81 项官方逐条评分（官方过线 77/81），重点考 55 份附件大规模跨文件核对、表格审阅能力与保密来信处理 | 此前仅在旧版线上试跑过且未拿到诉讼工具权限；最新代码正在本机全栈首次正面对比公司标准版 |
+| **[LegalReasonBench](https://www.micro1.ai/benchmark/legal-reason-bench)**<br/>micro1 公开多阶段诉讼推理基准（[HuggingFace 数据集](https://huggingface.co/datasets/micro1-inc/LegalReasonBench)） | **[美国不方便法院移送动议案（`FNC`）](https://huggingface.co/datasets/micro1-inc/LegalReasonBench/tree/main/tasks/lrb-forum-non-conveniens-response)**及多轮原案（如 **[`DCCA` 警员纪律复审](https://huggingface.co/datasets/micro1-inc/LegalReasonBench/tree/main/tasks/lrb-dcca-challenge-police-discipline)**）：长卷宗逐页引证、拆解对方论点与统计口径漏洞，以及 3–4 轮连续推进的诉讼程序 | `FNC` 首轮 128 分官方评分表加 2 项各扣 30 分红线；`DCCA` 等考跨轮状态保持与长程程序推理 | 此前仅跑过内部改写版 `FNC2`（96.5 分，高于裸模型 92.5）；最新代码正在补跑官方原版与多轮原案 |
 
 ### 2. 团队内部构造的双轮验证案与性能对比
-- **用途边界**：团队内部构造的 5 道复杂双轮案（香港 HKIAC 商事仲裁案、宁澜货款补件仲裁条款反转案、两站服务费跨轮重算案、虚构法院规则英文两轮案、美国移送改稿案）以及 1 道非诉合同修订案（GLB 票务协议 `REDLINE`），主要用来验证跨轮补件局部重规划、工具对接稳定性、非诉零侵入和成本效率。
+- **用途边界**：团队内部构造的 5 道复杂双轮案（香港 HKIAC 商事仲裁案、宁澜货款补件仲裁条款反转案、两站服务费跨轮重算案、虚构法院规则英文两轮案、美国移送改稿案）以及 1 道非诉合同修订案（GLB 票务协议 [`REDLINE`](https://huggingface.co/datasets/legalbenchmarks/glb/tree/main/tasks/concert-ticketing-agreement-markup)），主要用来验证跨轮补件局部重规划、工具对接稳定性、非诉零侵入和成本效率。
 - **已有观测数据（上一版本）**：5 道内部复杂双轮案均分由改造前的 75.6 升至 98.4（香港仲裁两轮满分且真实跑通表格审阅，宁澜补件做到 0 漏改 0 误改），总模型费用降为公司标准版的 1/4（\$6.94 对比 \$27.83）；纯非诉 `REDLINE` 调用诉讼工具 0 次。
 - **效率说明**：在保证交稿质量与公司原版保持一致的前提下，简单短案耗时从改造前的 617.6 秒压缩到 75.7 秒（提速约 8 倍），避免了简单案件空走重流程。
 
