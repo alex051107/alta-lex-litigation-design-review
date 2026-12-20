@@ -225,15 +225,19 @@ def review_results(assessment, query, receipt):
 
     # Jurisdiction-agnostic review when no static provision template is registered for the forum.
     expected_jur = (query.get("jurisdiction") or (receipt.get("request") or {}).get("jurisdiction") or "").strip().casefold()
+    pub_tokens = [tok for tok in re.split(r"[/_,:\-\s]+", str(query.get("publication") or "").casefold()) if len(tok) >= 3]
     located = False
     for rule in receipt["ruleCandidates"]:
         url = str(rule.get("source_ref") or "").strip()
         text = str(rule.get("text") or "").strip()
         rule_jur = str(rule.get("jurisdiction") or "").strip().casefold()
         if (rule.get("text_kind") != "original" or rule.get("source_status") != "NOT_VERIFIED"
-                or not url or not text):
+                or not (url.startswith("http://") or url.startswith("https://")) or not text):
             continue
-        if expected_jur and rule_jur and rule_jur != expected_jur and expected_jur not in rule_jur and rule_jur not in expected_jur:
+        if expected_jur and (not rule_jur or (rule_jur != expected_jur and expected_jur not in rule_jur and rule_jur not in expected_jur)):
+            continue
+        haystack = f"{url} {text}".casefold()
+        if pub_tokens and not any(tok in haystack for tok in pub_tokens):
             continue
         report["questions"].append(dict(
             source=url,

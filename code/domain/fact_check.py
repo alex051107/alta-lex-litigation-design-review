@@ -33,7 +33,7 @@ _PARTY_LETTER = re.compile(
     r"|(?:party|client|counterparty|plaintiff|defendant|claimant|respondent)['’]s[\s_-]+account(?![a-z])(?![\s_-]+(?:statement|opening|agreement|details|transactions|receivable|summary|number|balance|ledger|activity|history|report|sheet))",
     re.I,
 )
-_COUNT = re.compile(r"[零一二三四五六七八九十百千万亿]+(?=\s*(?:份|批|件|次|张|人|天|期|笔|个))")
+_COUNT = re.compile(r"[零一二三四五六七八九十百千万亿]{1,8}(?=\s*(?:份|批|件|次|张|人|天|期|笔|个))")
 _DURATION_MODIFIER = (
     r"(?:完整|连续|整|满|足|自然|日历|公历|农历|法定|银行|营业|交易|工作|办公|会计|财务|财政|纳税|计息|结算|核算)"
 )
@@ -64,7 +64,7 @@ _EXPLICIT_CURRENCY_RE = re.compile(
 
 
 _CLASSIFIER_COUNT_RE = re.compile(
-    r"(\d+(?:,\d{3})*|[零一二三四五六七八九十百千万亿两兩]+)\s*(份|批|件|次|张|人|天|期|笔|个)"
+    r"((?>\d{1,12}(?:,\d{3})*)|[零一二三四五六七八九十百千万亿两兩]{1,8})\s*(份|批|件|次|张|人|天|期|笔|个)"
 )
 
 
@@ -91,11 +91,13 @@ def _classifier_counts(text: str) -> dict[str, set[str]]:
 
 
 _DOCUMENT_ONE_CLASSIFIERS = frozenset({"份", "件", "张", "个"})
+# Strictly limited to non-factual discourse structure phrases (e.g. "第一轮", "两层异议", "一项请求").
+# Never strips factual document counts ("四份文件"/"三份文书"), clause/section numbers ("第99节"),
+# or arbitrary large numeric counts ("99点异议").
 _STRUCTURAL_OVERVIEW_RE = re.compile(
-    r"第\s*(?:[零一二三四五六七八九十百千万亿两兩]+|\d+)\s*(?:轮|层|步|方面|部分|节|篇)"
-    r"|(?:[两兩二三四五]|\d+)\s*(?:层|步|方面|点)\s*(?:异议|抗辩|理由|意见|问题|主张|请求|争议|含义|安排|审查|原因)"
+    r"第\s*(?:[一二三四五]|[1-5])\s*(?:轮|层|步|方面|部分)"
+    r"|(?:[两兩二三四]|[2-4])\s*(?:层|步|方面)\s*(?:异议|抗辩|理由|意见|问题|主张|请求|争议|含义|安排|审查|原因)"
     r"|(?:第\s*)?[一1]\s*项\s*(?:请求|主张|异议|抗辩|意见|申请|声明|要求|事实|工作)"
-    r"|[两兩二三四]\s*份\s*(?:文件|文书|资料)"
 )
 def _numeric_claims(
     text,

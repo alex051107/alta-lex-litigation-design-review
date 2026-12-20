@@ -1,7 +1,7 @@
 import type { Tool } from "@earendil-works/pi-ai";
 import { defineExtension, type AgentChange, type Extension, type ToolRegistration } from "@earendil-works/pi-durable";
 import { map, unknown } from "@earendil-works/pi-schema";
-import { isLitigationProfile, resolveRunProfile, type LitigationMandateView } from "../kernel/litigation-profile.ts";
+import { isLitigationProfile, resolveRunProfile, type LitigationMandateView } from "../litigation-profile.ts";
 
 export const LITIGATION_TOOLS_EXTENSION_NAME = "altalex.litigation-tools";
 

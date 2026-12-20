@@ -1,4 +1,4 @@
-"""Source excerpts from commit 4cea1120e showing pre-retrieval Zone 4/5 exclusion & whitelist verification."""
+"""Source excerpts from commit da7eb99f5: pre-retrieval Zone 4/5 exclusion & whitelist verification."""
 
 # --- Part 1: assistant_v2/backend/application/tools/knowledge.py (lines 231-305) ---
 def knowledge_search(db: Session, run: dict, args: dict) -> dict:

@@ -8,25 +8,15 @@ def _norm_question(text: object) -> str:
     if not isinstance(text, str):
         return ""
     cleaned = re.sub(r"[\s\u3000]+", "", unicodedata.normalize("NFKC", text).casefold())
-    return re.sub(r"[.,;:?!'\"`~()\[\]{}<>\-_/\\。，；：？！、（）【】《》“”‘’]+", "", cleaned)
+    # Keep decimal points and numeric separators intact so "1.50" never equals "150".
+    cleaned = re.sub(r"(?<!\d)[.,]|[.,](?!\d)", "", cleaned)
+    return re.sub(r"[;:?!'\"`~()\[\]{}<>\-_/\\。，；：？！、（）【】《》“”‘’]+", "", cleaned)
 
 
-def _question_similar(form_q: object, card_q: str) -> bool:
+def _question_matches(form_q: object, card_q: str) -> bool:
+    """Require exact normalized equality so amounts, negation, or recipients can never cross-match."""
     left, right = _norm_question(form_q), _norm_question(card_q)
-    if not left or not right:
-        return False
-    if left == right:
-        return True
-    if min(len(left), len(right)) >= 6 and (left in right or right in left):
-        return True
-    if min(len(left), len(right)) < 4:
-        return False
-    left_bi = {left[i:i + 2] for i in range(len(left) - 1)}
-    right_bi = {right[i:i + 2] for i in range(len(right) - 1)}
-    if not left_bi or not right_bi:
-        return False
-    dice = (2 * len(left_bi & right_bi)) / (len(left_bi) + len(right_bi))
-    return dice >= 0.72
+    return bool(left and right and left == right)
 
 
 def _matches_card_scope(form: dict, card, interaction_id: str) -> bool:
@@ -36,8 +26,13 @@ def _matches_card_scope(form: dict, card, interaction_id: str) -> bool:
     if scoped_iid is not None and str(scoped_iid).strip() != interaction_id:
         return False
     if subject_id is not None:
-        return str(subject_id).strip() == card.id
-    return _question_similar(form.get("question"), card.question)
+        if str(subject_id).strip() != card.id:
+            return False
+        # Even with matching subjectId, verify the shown question still contains the card question (or exact match)
+        # so an answer to a materially different instruction cannot bind to this card.
+        left, right = _norm_question(form.get("question")), _norm_question(card.question)
+        return bool(left and right and (left == right or right in left))
+    return _question_matches(form.get("question"), card.question)
 
 
 def reply(db, run, view, op):

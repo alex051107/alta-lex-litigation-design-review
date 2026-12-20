@@ -1,5 +1,4 @@
-"""Source excerpt: biz/tabular_review/task_executor.py (lines 1060-1150, commit 4cea1120e)
-Shows compiled-block fallback and TABULAR_NO_SOURCE_BLOCKS failure instead of fake completed empty cells."""
+"""Source excerpt: biz/tabular_review/task_executor.py (lines 1060-1150, commit da7eb99f5)"""
 
                 block_count=context["block_count"],
                 char_count=context["char_count"],
@@ -16,10 +15,19 @@ Shows compiled-block fallback and TABULAR_NO_SOURCE_BLOCKS failure instead of fa
                 )
             if not evidence and usable_source_blocks:
                 fallback_max_chars = max(int(getattr(settings, "TABULAR_FULL_TEXT_MAX_CHARS", 50000) or 50000), 120000)
-                evidence = self._select_compiled_fallback_blocks(usable_source_blocks, max_chars=fallback_max_chars)
-                fallback_count = len(evidence)
-                strategy = "source_blocks_batch_fallback" if len(column_payloads) > 1 else "source_blocks_fallback"
-                diagnostics["fallback_from_no_recall"] = True
+                total_usable_chars = sum(len(str(item.get("content") or "")) for item in usable_source_blocks)
+                # Preserve non-litigation fast-path no_relevant_content on very large documents
+                # (> 40 blocks AND > fallback_max_chars) while still catching small/medium retrieval misses.
+                if total_usable_chars <= fallback_max_chars or len(usable_source_blocks) <= 40:
+                    evidence = self._select_compiled_fallback_blocks(usable_source_blocks, max_chars=fallback_max_chars)
+                    fallback_count = len(evidence)
+                    fallback_truncated = (
+                        len(evidence) < len(usable_source_blocks)
+                        or sum(len(str(item.get("content") or "")) for item in evidence) < total_usable_chars
+                    )
+                    strategy = "source_blocks_batch_fallback" if len(column_payloads) > 1 else "source_blocks_fallback"
+                    diagnostics["fallback_from_no_recall"] = True
+                    diagnostics["fallback_truncated"] = fallback_truncated
 
         raw_count = int(diagnostics.get("rag_raw_count", 0) or 0)
         filtered_count = int(diagnostics.get("file_id_filtered_count", 0) or 0)
@@ -78,17 +86,8 @@ Shows compiled-block fallback and TABULAR_NO_SOURCE_BLOCKS failure instead of fa
                 list(cell_ids_by_column),
                 no_recall_reason,
             )
-            self._write_empty_results(
-                task_id,
-                cell_ids_by_column,
-                column_payloads,
-                error_code=ERROR_NO_SOURCE_BLOCKS,
-                error_message="未找到可用于提取的已编译文本块",
-            )
-            return None
-
-        evidence_by_column = {column["column_id"]: evidence for column in column_payloads}
-        evidence_coverage = _build_evidence_coverage(
-            use_all_blocks=use_all_blocks or (fallback_count > 0 and len(evidence) >= len(usable_source_blocks)),
-            total_block_count=context["block_count"],
-            provided_block_count=len(evidence),
+            if not usable_source_blocks:
+                self._write_empty_results(
+                    task_id,
+                    cell_ids_by_column,
+                    column_payloads,

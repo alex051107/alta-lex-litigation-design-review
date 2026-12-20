@@ -113,8 +113,17 @@ def advise(task, request, suggested, parallel, provisional, pending=None):
     }
 
 
-_COURT = re.compile(r"起诉状|起诉书|民事诉状|法院诉状|court[ _-]pleading|(?:civil[ _-])?complaint\b", re.I)
-_RESPONSE = re.compile(r"实体答辩|民事答辩状|反诉状?|merits[ _-]defen[sc]e|counterclaim", re.I)
+_COURT = re.compile(
+    r"起诉状|起诉书|民事诉状|法院诉状|court[ _-]pleading|(?:civil[ _-])?complaint\b"
+    r"|statement[ _-]+of[ _-]+claim\b|particulars[ _-]+of[ _-]+claim\b|points[ _-]+of[ _-]+claim\b"
+    r"|writ[ _-]+of[ _-]+summons\b",
+    re.I,
+)
+_RESPONSE = re.compile(
+    r"实体答辩|民事答辩状|仲裁答辩状|(?<!通知)(?<!初步)(?<!英文)答辩状|反诉状?|(?:仲裁)?反请求"
+    r"|merits[ _-]+defen[sc]e|counter[\s-]*claim|statement[ _-]+of[ _-]+defen[cs]e\b|points[ _-]+of[ _-]+defen[cs]e\b",
+    re.I,
+)
 _FOLLOW_UP = {
     "FORUM_OR_ARBITRATION_CONFLICT": "JURISDICTION",
     "WAIVER_TRAP_HIGH_RISK_PROCEDURE": "JURISDICTION",
@@ -128,9 +137,16 @@ FilingTarget = Literal["COURT_PLEADING", "MERITS_DEFENSE"]
 
 
 _NOTICE_ANSWER_FORBIDDEN = re.compile(
-    r"counter[\s-]*claim|set[\s-]*off|statement of defen[cs]e|merits defen[cs]e|defen[cs]e on the merits"
-    r"|complaint|affidavit|witness|\bmemo(?:randum)?\b|\bopinion\b|legal advice|strategy|accounting|calculation"
-    r"|反诉|抵销|实体答辩|民事答辩|起诉状|起诉书|证人|誓章|内部意见|法律意见|中文意见|备忘录?|行动建议|费用核算|费用测算|意见(?!稿)",
+    r"counter[\s-]*claim|set[\s-]*off|statement of defen[cs]e|statement of claim|particulars of claim"
+    r"|points of claim|points of defen[cs]e|writ of summons|merits defen[cs]e|defen[cs]e on the merits"
+    r"|complaint|petition|memorial|(?:final|merits|closing|opening|post[\s-]*hearing)\s+submissions?\b"
+    r"|liability|damages|quantum|closing|opening|rejoinder|sur[\s-]*reply|skeleton"
+    r"|affidavit|witness|\bmemo(?:randum)?\b|\bopinion\b|legal advice|strategy|accounting|calculation"
+    r"|反诉|反请求|抵销|实体答辩|民事答辩|仲裁答辩状|答辩状|起诉状|起诉书|证人|誓章|内部意见|法律意见|中文意见|备忘录?|行动建议|费用核算|费用测算|意见(?!稿)",
+    re.I,
+)
+_PRELIMINARY_NOTICE_AFFIRMATIVE = re.compile(
+    r"\b(?:notice|request|preliminary|initial|first|answer|response|reservation|jurisdiction)\b|答复|通知|初步|首次|管辖|保留",
     re.I,
 )
 
@@ -183,7 +199,7 @@ def is_notice_answer(title, *, preliminary_notice: bool = False):
             or _COURT.search(check_text) or _RESPONSE.search(check_text)):
         return False
     if preliminary_notice:
-        return True
+        return bool(_PRELIMINARY_NOTICE_AFFIRMATIVE.search(check_text))
 
     def _clean(text: str) -> str:
         return " ".join(re.sub(r"[_/\-–—:：|,;]+", " ", text).split())
@@ -194,11 +210,36 @@ def is_notice_answer(title, *, preliminary_notice: bool = False):
     return bool(_NOTICE_ANSWER_RE.fullmatch(name) or _NOTICE_ANSWER_RE.fullmatch(stripped))
 
 
-def is_preliminary_notice_task(task) -> bool:
-    return is_notice_answer(
+def is_preliminary_notice_task(
+    task,
+    state=None,
+    *,
+    target: str | None = None,
+    triggered: list[str] | tuple[str, ...] | None = None,
+    resolved_jurisdiction: bool | None = None,
+) -> bool:
+    if not is_notice_answer(
         getattr(task, "deliverable_kind", ""),
         preliminary_notice=bool(getattr(task, "preliminary_notice", False)),
-    )
+    ):
+        return False
+    if state is None:
+        return True
+    if getattr(task, "kind", None) != "DRAFT" or getattr(task, "filing_target", None) or infer_filing(task):
+        return False
+    proceeding = state.intake.proceedings.get(getattr(task, "proceeding_id", None))
+    if not proceeding or proceeding.proceeding_type != "international_arbitration":
+        return False
+    effective_target = target if target is not None else (task.routing.target if task.routing else "OTHER")
+    if effective_target != "OTHER":
+        return False
+    risks = set(triggered or ())
+    if task.routing:
+        risks.update(task.routing.risks)
+    resolved = jurisdiction_resolved(state, task) if resolved_jurisdiction is None else resolved_jurisdiction
+    if "HIGH_RISK_PROCEDURE" in risks and not resolved:
+        return False
+    return True
 
 
 def jurisdiction_resolved(state, task) -> bool:
@@ -527,7 +568,13 @@ def execution_plan(task, state, parallel, provisional=False, suggested=None):
             plan["needs_minimal_rule_discovery"] = True
     plan["check_dependencies"] = check_dependencies(task, plan["open_checks"])
     plan["execution_track"] = work_track(parallel, triggered, ask_forum or plan["open_checks"], plan["check_dependencies"])
-    notice_eligible = is_preliminary_notice_task(task)
+    notice_eligible = is_preliminary_notice_task(
+        task,
+        state,
+        target=target,
+        triggered=triggered,
+        resolved_jurisdiction=resolved_jur,
+    )
     plan["preliminary_notice"] = bool(getattr(task, "preliminary_notice", False))
     plan["preliminary_notice_eligible"] = notice_eligible
     plan["hold_for_jurisdiction"] = hold

@@ -7,12 +7,13 @@
 //      repair times out or still collapses into a short delta patch.
 
 import type { SubmissionRecord } from "@earendil-works/pi-durable";
-import type { RunItem } from "../domain/run-items.ts";
-import type { TerminationReason } from "../domain/run-state.ts";
-import type { DeliveryDiagnostic, RunRecord } from "../domain/runs.ts";
-import type { ActiveRun, EventsPort, HostContext } from "../kernel/host-context.ts";
-import { languageReminder, type OtherLanguage, writtenLanguage } from "../kernel/language.ts";
-import { renderPromptSection } from "../kernel/prompt-loader.ts";
+import type { RunItem } from "../../domain/run-items.ts";
+import type { TerminationReason } from "../../domain/run-state.ts";
+import type { DeliveryDiagnostic, RunRecord } from "../../domain/runs.ts";
+import type { ActiveRun, EventsPort, HostContext } from "../host-context.ts";
+import { languageReminder, type OtherLanguage, writtenLanguage } from "../language.ts";
+import { isLitigationMandate } from "../litigation-profile.ts";
+import { renderPromptSection } from "../prompt-loader.ts";
 
 const DELTA_REWRITE_PREFIX = "delivery_check:delta_rewrite:";
 const PRIOR_TURN_SHELL_MAX_CHARS = 2_500;
@@ -333,9 +334,13 @@ export async function recoverLitigationDeliveryDraft(
 		readonly hasModelAnswer: boolean;
 		readonly artifacts: number;
 		readonly answer: string | undefined;
+		readonly answerStopReason?: string;
 	},
 ): Promise<RecoveredDeliveryDraftResult | undefined> {
-	const { run, submission, reason, stopping, handedBack, delivered, usedVerifiedReview, hasModelAnswer, artifacts, answer } = input;
+	const {
+		run, submission, reason, stopping, handedBack, delivered,
+		usedVerifiedReview, hasModelAnswer, artifacts, answer, answerStopReason,
+	} = input;
 	if (run.agentId !== "main" || usedVerifiedReview || handedBack) return undefined;
 
 	if (
@@ -379,7 +384,8 @@ export async function recoverLitigationDeliveryDraft(
 	if (submission.status === "done" && !delivered && answer?.trim()) {
 		const prior = await recoverableDeliveryCheckDraft(deps.events, run.runId, { requireAdvisory: true });
 		if (!prior || artifacts > (prior.priorArtifactCount ?? 0)) return undefined;
-		const matched = detectDeltaPatchReply(prior.text.trim().length, answer);
+		const truncated = isLitigationMandate(run.mandate) && answerStopReason === "length";
+		const matched = truncated ? ["stop_reason:length"] : detectDeltaPatchReply(prior.text.trim().length, answer);
 		if (matched.length === 0) return undefined;
 		await deps.events.append(
 			run.runId,
@@ -388,7 +394,7 @@ export async function recoverLitigationDeliveryDraft(
 				v: 1,
 				event: "run.notice",
 				data: {
-					notice: "delivery_delta_fallback",
+					notice: truncated ? "delivery_length_fallback" : "delivery_delta_fallback",
 					entryId: prior.entryId,
 					priorChars: prior.text.trim().length,
 					shortAnswerChars: answer.trim().length,
@@ -396,17 +402,20 @@ export async function recoverLitigationDeliveryDraft(
 				},
 				at: Date.now(),
 			},
-			`delivery_delta_fallback:${run.runId}:${Number(submission.id)}`,
+			`${truncated ? "delivery_length_fallback" : "delivery_delta_fallback"}:${run.runId}:${Number(submission.id)}`,
 			"internal",
 		);
 		return {
 			answer: prior.text,
 			answerEntryId: prior.entryId,
-			warning:
-				writtenLanguage(prior.text) === "zh"
+			warning: truncated
+				? (writtenLanguage(prior.text) === "zh"
+					? "交付前复核返修输出达到长度上限被截断，已保留并交付复核前的完整全文。"
+					: "The pre-delivery repair hit the output length limit and was truncated; the complete prior draft has been preserved and delivered.")
+				: (writtenLanguage(prior.text) === "zh"
 					? "交付前复核返修仅返回局部增量补丁，已保留并交付复核前的完整全文。"
-					: "The pre-delivery repair returned only a partial delta patch; the complete prior draft has been preserved and delivered.",
-			diagnostic: { code: "unresolved_check", check: "delivery_repair_delta" },
+					: "The pre-delivery repair returned only a partial delta patch; the complete prior draft has been preserved and delivered."),
+			diagnostic: { code: "unresolved_check", check: truncated ? "delivery_repair_truncated" : "delivery_repair_delta" },
 		};
 	}
 

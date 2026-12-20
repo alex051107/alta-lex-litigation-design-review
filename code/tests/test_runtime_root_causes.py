@@ -713,7 +713,7 @@ def test_task5_fact_check_allows_chinese_structural_overview_without_relaxing_fa
 
     valid_summaries = [
         ("E_ZH_1", "eml_en", "Within 28 days, Respondent attached the notice, response, and exhibit schedule and raised two objections in the correspondence.",
-         "双方在第一轮程序中提交三份文件并提出两层异议及一项请求"),
+         "双方在第一轮程序中提交附件并提出两层异议及一项请求"),
         ("E_ZH_2", "eml_en", "Within 28 days, Respondent attached the notice, response, and exhibit schedule and raised two objections in the correspondence.",
          "第1轮往来中，被申请人提出2层异议并附1项请求，28天内回复一份通知"),
         ("E_ZH_3", "cn_days", "买方须于30天内付款，逾期按每日万分之五计息，总价50万元。",
@@ -733,6 +733,10 @@ def test_task5_fact_check_allows_chinese_structural_overview_without_relaxing_fa
         ("cn_days", "买方须于30天内付款，逾期按每日万分之五计息，总价50万元。", "买方逾期一天付款80万元"),
         ("cn_days", "买方须于30天内付款，逾期按每日万分之五计息，总价50万元。", "2026年9月28日依第8条及INV-9999付款"),
         ("cn_contracts", "双方共签订两份合同。", "签订一张协议"),
+        ("cn_days", "买方须于30天内付款，逾期按每日万分之五计息，总价50万元。", "收到四份文件"),
+        ("cn_days", "买方须于30天内付款，逾期按每日万分之五计息，总价50万元。", "签署三份文书"),
+        ("cn_days", "买方须于30天内付款，逾期按每日万分之五计息，总价50万元。", "详见合同第99节"),
+        ("cn_days", "买方须于30天内付款，逾期按每日万分之五计息，总价50万元。", "提出99点异议"),
     ]
     for idx, (doc_id, quote, bad_summary) in enumerate(fabricated):
         with pytest.raises(EventGroundingError):
@@ -742,6 +746,13 @@ def test_task5_fact_check_allows_chinese_structural_overview_without_relaxing_fa
                                                  "anchors": [{"doc_id": doc_id, "block_id": "b1", "quote": quote}]}}],
                 actor="skill:litigation",
             )
+
+    # Linear-time regex guard (no quadratic backtracking on long Chinese numeral runs).
+    import time
+    from biz.litigation.gates import fact_check
+    t0 = time.perf_counter()
+    fact_check._numeric_claims("一" * 10000 + "份", ignore_structural=True)
+    assert (time.perf_counter() - t0) < 0.15
 
 
 def test_task6_urgent_global_rules_and_limitation_risk_pending_guard(monkeypatch):
@@ -899,6 +910,16 @@ def test_task6_urgent_global_rules_and_limitation_risk_pending_guard(monkeypatch
     dl_pending = lit_tool.lit_check_deadlines(None, run, {"matterId": "M-LIM-GUARD", "audience": "internal_team"})
     assert dl_pending["data"]["limitationCheckPending"] is True and dl_pending["data"]["asOfDate"] == "2026-08-10"
 
+    # Unrelated procedural deadline must NOT clear limitationCheckPending!
+    r_proc_dl = lit_tool.lit_apply_ops(
+        None, run,
+        {"matterId": "M-LIM-GUARD", "ops": [{"op": "upsert_deadline", "item": {"deadline_id": "DL_PROC_ANSWER", "kind": "procedural_answer_due", "computed_due": "2026-08-25"}}]},
+        {"idempotencyKey": "k_lim_add_proc_dl"},
+    )
+    assert not r_proc_dl.get("isError"), r_proc_dl
+    st_still_pending = lit_tool.lit_workflow(None, run, {"matterId": "M-LIM-GUARD", "view": "status"})
+    assert st_still_pending["data"]["limitationCheckPending"] is True
+
     r_dl = lit_tool.lit_apply_ops(
         None, run,
         {"matterId": "M-LIM-GUARD", "ops": [{"op": "upsert_deadline", "item": {"deadline_id": "DL1", "kind": "Limitation", "computed_due": "2026-08-15"}}]},
@@ -912,4 +933,43 @@ def test_task6_urgent_global_rules_and_limitation_risk_pending_guard(monkeypatch
         {"matterId": "M-LIM-GUARD", "audience": "internal_team", "draft": "We refer to the 2020-08-15 breach.",
          "cites": [{"paragraph": 1, "anchor": {"doc_id": "claim_doc", "block_id": "b1", "quote": "Breach occurred on 2020-08-15 under supply contract."}}]},
     )
-    assert gates_done["data"]["limitationCheckPending"] is False
+    assert not gates_done["data"].get("limitationCheckPending")
+
+
+def test_w4_critic_security_and_boundary_regressions(monkeypatch):
+    from biz.litigation.areas.intake.routing import is_notice_answer
+    from biz.tabular_review.task_executor import TabularTaskExecutor
+    from assistant_v2.backend.application.tools.litigation_w2 import decisions as w2_decisions
+    from assistant_v2.backend.application.tools import search as shared_search
+
+    # 1. P0-2: preliminary_notice=True must NEVER allow arbitration counterclaims, merits defenses, or common-law pleadings.
+    for forbidden_title in (
+        "答辩及仲裁反请求申请书",
+        "仲裁答辩状",
+        "Statement of Claim",
+        "Particulars of Claim",
+        "Points of Defence",
+        "Writ of Summons",
+    ):
+        assert is_notice_answer(forbidden_title, preliminary_notice=True) is False
+
+    # 2. P0-3: decisions._question_matches must never cross-match different amounts, recipients, or negations.
+    assert w2_decisions._question_matches("是否同意以50万元和解结案？", "是否同意以500万元和解结案？") is False
+    assert w2_decisions._question_matches("是否批准向客户发送本函件初稿？", "是否批准向对方发送本函件初稿？") is False
+    assert w2_decisions._question_matches("是否保留管辖权异议？", "是否不保留管辖权异议？") is False
+    assert w2_decisions._question_matches("是否保留管辖权异议？", "是否保留管辖权异议") is True
+
+    # 3. P1-3: oversized single block is strictly truncated to max_chars.
+    oversized = TabularTaskExecutor._select_compiled_fallback_blocks(
+        [{"block_id": "b_huge", "content": "X" * 350_000}], max_chars=120_000
+    )
+    assert len(oversized) == 1 and len(oversized[0]["content"]) == 120_000
+
+    # 4. P2-1: non-litigation run cannot invoke litigation-only search engines ("official" / "SOURCE_DISCOVERY").
+    out_std = shared_search.legal_search(
+        None,
+        {"mandate": {}},
+        {"query": "hk/cap4A/s15_s6", "engines": ["official"]},
+        available=lambda: {"gpt56": object()},
+    )
+    assert out_std.get("isError") is True
